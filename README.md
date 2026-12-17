@@ -70,7 +70,7 @@ My research and teaching experience spans Software Engineering, artificial intel
 
 My academic background, appointments, publications, patents, and research projects are summarized below.
 
- [View My CV (PDF)](https://github.com/faiza-nawaz/CV/blob/main/FCV_Faiza_2026%20(1).pdf)
+ [View My CV (PDF)](https://github.com/faiza-nawaz/CV/blob/main/CV_Faiza_2026%20(1).pdf)
 
 
 
