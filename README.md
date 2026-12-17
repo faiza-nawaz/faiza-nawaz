@@ -68,11 +68,12 @@ My research and teaching experience spans Software Engineering, artificial intel
 
 ## 📄 Academic CV
 
-My academic background, appointments, publications, patents, and research projects are summarized above.
+My academic background, appointments, publications, patents, and research projects are summarized below.
 
-<!-- Once you upload a public-safe CV PDF to this profile repository, uncomment the next line:
-[![View Full CV](https://img.shields.io/badge/View%20Full%20Academic%20CV-PDF-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](CV/Faiza_Nawaz_CV.pdf)
--->
+ [View My CV (PDF)](https://github.com/faiza-nawaz/CV/blob/main/FCV_Faiza_2026%20(1).pdf)
+
+
+
 
 ---
 
