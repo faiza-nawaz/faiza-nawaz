@@ -77,7 +77,7 @@ My academic background, appointments, publications, patents, and research projec
 
 ---
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 📧 **University email:** [fnawaz@uottawa.ca](mailto:fnawaz@uottawa.ca)
 
